@@ -1,0 +1,72 @@
+{
+  "code": "064350",
+  "corp_code": "00302926",
+  "source": "OpenDART",
+  "fetched_at": "2026-11-24T12:48:14",
+  "unit": "원",
+  "annual": [
+    {
+      "year": 2020,
+      "revenue": 2785326054000,
+      "op_income": 82061321000,
+      "op_margin": 0.0295,
+      "net_income": 31021455000,
+      "net_margin": 0.0111,
+      "fs_div": "CFS"
+    },
+    {
+      "year": 2021,
+      "revenue": 2872511952000,
+      "op_income": 80217965000,
+      "op_margin": 0.0279,
+      "net_income": 66508112000,
+      "net_margin": 0.0232,
+      "fs_div": "CFS"
+    },
+    {
+      "year": 2022,
+      "revenue": 3163343615000,
+      "op_income": 147486669000,
+      "op_margin": 0.0466,
+      "net_income": 197797542000,
+      "net_margin": 0.0625,
+      "fs_div": "CFS"
+    },
+    {
+      "year": 2023,
+      "revenue": 3587382453000,
+      "op_income": 210046594000,
+      "op_margin": 0.0586,
+      "net_income": 161027790000,
+      "net_margin": 0.0449,
+      "fs_div": "CFS"
+    },
+    {
+      "year": 2024,
+      "revenue": 4376597857000,
+      "op_income": 456565534000,
+      "op_margin": 0.1043,
+      "net_income": 406891810000,
+      "net_margin": 0.093,
+      "fs_div": "CFS"
+    },
+    {
+      "year": 2025,
+      "revenue": 5839031553000,
+      "op_income": 1005640509000,
+      "op_margin": 0.1722,
+      "net_income": 769947514000,
+      "net_margin": 0.1319,
+      "fs_div": "CFS"
+    }
+  ],
+  "latest_quarter": {
+    "period": "2026-3Q(누적)",
+    "revenue": 4684203844000,
+    "op_income": 703658296000,
+    "op_margin": 0.1502,
+    "net_income": 563304823000,
+    "net_margin": 0.1203,
+    "fs_div": "CFS"
+  }
+}

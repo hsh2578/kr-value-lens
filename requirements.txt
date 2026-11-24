@@ -1,0 +1,10 @@
+# 데이터 수집·계산 (Python 3.11+)
+pandas>=2.0
+numpy>=1.26
+pyarrow>=14          # dartlab 미러(parquet) 읽기
+requests>=2.31
+beautifulsoup4>=4.12 # multpl.com 표 파싱 (S&P 500)
+yfinance>=0.2.40     # S&P 500 종가 폴백
+pykrx>=1.0.45        # 지수 PER/PBR (KRX 로그인) — 유일한 잔존 의존
+scipy>=1.11          # 백테스트 통계
+pytest>=8

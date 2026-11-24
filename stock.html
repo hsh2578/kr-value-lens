@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<title>종목 상세 — PER · PBR Lens</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="style.css?v=32">
+<script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+</head>
+<body>
+<header class="site-header site-header-detail">
+  <div class="header-inner">
+    <div class="brand brand-detail">
+      <a class="brand-back" href="index.html" aria-label="대시보드로 돌아가기">←</a>
+      <div>
+        <h1 class="brand-title brand-title-stock" id="stock-title">종목 상세</h1>
+        <p class="brand-sub">PER · PBR Lens · 종목 상세</p>
+      </div>
+    </div>
+    <nav class="header-nav">
+      <a href="index.html#section-index">시장 지수</a>
+      <a href="index.html#section-screen">Top 30</a>
+      <a href="index.html#section-search">종목 검색</a>
+    </nav>
+  </div>
+  <div class="header-meta">
+    <span class="dot"></span>
+    <span>최근 갱신 <b id="updated">-</b></span>
+  </div>
+</header>
+
+<section class="brief-section" id="brief-section" style="display:none">
+  <article class="brief-card">
+    <p class="brief-kicker">종목 브리핑 <span id="brief-date"></span></p>
+    <h2 class="brief-headline" id="brief-headline"></h2>
+    <div class="brief-warn" id="brief-warn" style="display:none"></div>
+    <div class="brief-grid">
+      <div class="brief-main" id="brief-body"></div>
+      <aside class="brief-aside">
+        <div class="brief-price" id="brief-price"></div>
+        <div id="brief-aside"></div>
+      </aside>
+    </div>
+    <details class="brief-sources" id="brief-sources"></details>
+    <button type="button" class="brief-more" id="brief-more" aria-expanded="false">근거 자세히 보기 — AI 분석 원문 · 출처 전체</button>
+  </article>
+</section>
+
+<section class="signal-section" id="signal-section" style="display:none">
+  <div class="signal-card">
+    <div class="signal-header">
+      <div>
+        <h2>PER · PBR 기반 가치투자 시그널 분석</h2>
+        <p class="signal-rank-line" id="signal-rank-line">universe 분석 중...</p>
+      </div>
+      <div class="signal-tier-badge" id="signal-tier"></div>
+    </div>
+    <div class="signal-body">
+      <div class="signal-factors">
+        <h3>팩터 점수 (동일 비중 ⅓)</h3>
+        <div class="factor-list" id="signal-factors"></div>
+      </div>
+      <div class="signal-groups">
+        <h3>그룹 점수 (Z-Score)</h3>
+        <div class="group-list" id="signal-groups"></div>
+      </div>
+      <div class="signal-total">
+        <div class="total-lbl">정량 종합 (PER·PBR·전망 각 ⅓)</div>
+        <div class="total-val" id="signal-total">—</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="ai-section-detail" id="ai-section-detail" style="display:none">
+  <div class="ai-detail-card">
+    <div class="ai-detail-header">
+      <div>
+        <h2>AI 서브에이전트 분석</h2>
+        <p class="ai-detail-sub">
+          DART 공시·증권사 리포트·뉴스 자료 묶음 → .claude/agents/ 5종 (fundamental · risk · resolution-scout · synthesizer · ranker) 정성 분석 ·
+          정량 점수에는 영향 없음 · 정성 항목은 모두 출처 태그 필수
+        </p>
+      </div>
+      <div class="ai-detail-badges" id="ai-detail-badges"></div>
+    </div>
+    <div class="ai-detail-oneliner" id="ai-detail-oneliner"></div>
+    <div class="ai-uc" id="ai-detail-uc" style="display:none">
+      <div class="ai-uc-head">
+        <span class="ai-uc-lbl">왜 저평가인가 (숏 논거의 핵심)</span>
+        <span class="ai-uc-nat" id="ai-detail-uc-nat"></span>
+        <span class="ai-uc-flip" id="ai-detail-uc-flip" style="display:none"></span>
+      </div>
+      <div class="ai-uc-text" id="ai-detail-uc-text"></div>
+      <div class="ai-uc-basis" id="ai-detail-uc-basis" style="display:none"></div>
+    </div>
+    <div class="ai-res" id="ai-detail-res" style="display:none">
+      <div class="ai-res-head">
+        <span class="ai-res-lbl">이 저평가가 풀릴까</span>
+        <span class="ai-res-verdict" id="ai-detail-res-verdict"></span>
+        <span class="ai-res-window" id="ai-detail-res-window"></span>
+      </div>
+      <div class="ai-res-summary" id="ai-detail-res-summary"></div>
+      <div class="ai-res-cols">
+        <div class="ai-res-col ai-res-for">
+          <h4>해소 근거</h4>
+          <ul id="ai-detail-res-ev"></ul>
+        </div>
+        <div class="ai-res-col ai-res-against">
+          <h4>반증 · 심화 요인</h4>
+          <ul id="ai-detail-res-counter"></ul>
+        </div>
+      </div>
+    </div>
+    <div class="ai-detail-body ai-duel">
+      <div class="ai-detail-block ai-bear">
+        <h3>숏 논거 · 약세 시나리오</h3>
+        <ul class="ai-risks" id="ai-detail-risks"></ul>
+      </div>
+      <div class="ai-detail-block ai-bull">
+        <h3>반박 · 저평가 해소 논리</h3>
+        <ul class="ai-points" id="ai-detail-points"></ul>
+      </div>
+    </div>
+    <div class="ai-watch" id="ai-detail-watch" style="display:none">
+      <h3>Watch · 모니터링 지표 <span class="ai-watch-sub">이 논리가 맞는지 확인하려면 무엇을 볼 것인가</span></h3>
+      <ul class="ai-watch-list" id="ai-detail-watch-list"></ul>
+    </div>
+    <div class="ai-detail-verdict" id="ai-detail-verdict"></div>
+    <div class="ai-detail-meta" id="ai-detail-meta"></div>
+  </div>
+</section>
+
+<section class="fin-section" id="fin-section" style="display:none">
+  <div class="fin-card">
+    <div class="fin-head">
+      <h2>재무 추이</h2>
+      <p class="fin-sub">DART 공식 공시 · 매출(막대) · 영업이익률(선) — 저평가가 이익 훼손 탓인지 데이터로 확인</p>
+    </div>
+    <div class="fin-chart" id="fin-chart"></div>
+  </div>
+</section>
+
+<main>
+  <aside class="sidebar">
+    <h2>표시</h2>
+    <label><input type="checkbox" id="opt-band" checked> 평균 ±1σ 밴드</label>
+    <label><input type="checkbox" id="opt-mean" checked> 평균선</label>
+
+    <h2>기간</h2>
+    <select id="opt-period">
+      <option value="10">10년</option>
+      <option value="5" selected>5년</option>
+      <option value="3">3년</option>
+      <option value="1">1년</option>
+    </select>
+
+    <h2 id="summary-title">통계 + 컨센서스</h2>
+    <div id="summary"></div>
+
+    <p class="note" id="note"></p>
+    <div class="legend-note">
+      <span><span class="legend-line legend-mean"></span>평균선</span>
+      <span><span class="legend-band"></span>±1σ 밴드</span>
+      <span><span class="legend-line legend-fwd"></span>Forward (컨센서스)</span>
+    </div>
+  </aside>
+
+  <section class="charts">
+    <div class="chart-card" data-metric="per">
+      <h3>PER (주가수익비율)</h3>
+      <div id="chart-per"></div>
+    </div>
+    <div class="chart-card" data-metric="pbr">
+      <h3>PBR (주가순자산비율)</h3>
+      <div id="chart-pbr"></div>
+    </div>
+    <div class="chart-card" data-metric="market_cap">
+      <h3>시가총액</h3>
+      <div id="chart-cap"></div>
+    </div>
+    <div class="chart-card" data-metric="close">
+      <h3>주가 (종가)</h3>
+      <div id="chart-close"></div>
+    </div>
+  </section>
+</main>
+
+<script src="stock.js?v=23"></script>
+</body>
+</html>

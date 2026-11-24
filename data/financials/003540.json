@@ -1,0 +1,45 @@
+{
+  "code": "003540",
+  "corp_code": "00110893",
+  "source": "OpenDART",
+  "fetched_at": "2026-11-23T22:15:08",
+  "unit": "원",
+  "annual": [
+    {
+      "year": 2023,
+      "revenue": 3854590575000,
+      "op_income": 161317426000,
+      "op_margin": 0.0419,
+      "net_income": 135831720000,
+      "net_margin": 0.0352,
+      "fs_div": "CFS"
+    },
+    {
+      "year": 2024,
+      "revenue": 4093862748000,
+      "op_income": 83593035000,
+      "op_margin": 0.0204,
+      "net_income": 144182139000,
+      "net_margin": 0.0352,
+      "fs_div": "CFS"
+    },
+    {
+      "year": 2025,
+      "revenue": 5063889973000,
+      "op_income": 301402464000,
+      "op_margin": 0.0595,
+      "net_income": 186726503000,
+      "net_margin": 0.0369,
+      "fs_div": "CFS"
+    }
+  ],
+  "latest_quarter": {
+    "period": "2026-3Q(누적)",
+    "revenue": 6956214555000,
+    "op_income": 460162719000,
+    "op_margin": 0.0662,
+    "net_income": 269517285000,
+    "net_margin": 0.0387,
+    "fs_div": "CFS"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "code": "125490",
+  "corp_code": "00683061",
+  "source": "OpenDART",
+  "fetched_at": "2026-11-23T22:16:41",
+  "unit": "원",
+  "annual": [
+    {
+      "year": 2023,
+      "revenue": 121979644190,
+      "op_income": 14909233251,
+      "op_margin": 0.1222,
+      "net_income": -3767123835,
+      "net_margin": -0.0309,
+      "fs_div": "CFS"
+    },
+    {
+      "year": 2024,
+      "revenue": 144441528834,
+      "op_income": 12275101471,
+      "op_margin": 0.085,
+      "net_income": 10297878965,
+      "net_margin": 0.0713,
+      "fs_div": "CFS"
+    },
+    {
+      "year": 2025,
+      "revenue": 155882334021,
+      "op_income": 10292961804,
+      "op_margin": 0.066,
+      "net_income": 3657713643,
+      "net_margin": 0.0235,
+      "fs_div": "CFS"
+    }
+  ],
+  "latest_quarter": {
+    "period": "2026-3Q(누적)",
+    "revenue": 142665719217,
+    "op_income": 6930531694,
+    "op_margin": 0.0486,
+    "net_income": 1948854316,
+    "net_margin": 0.0137,
+    "fs_div": "CFS"
+  }
+}
