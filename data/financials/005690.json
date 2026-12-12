@@ -2,7 +2,7 @@
   "code": "005690",
   "corp_code": "00145163",
   "source": "OpenDART",
-  "fetched_at": "2026-06-18T16:43:23",
+  "fetched_at": "2026-12-12T21:59:00",
   "unit": "원",
   "annual": [
     {
@@ -61,12 +61,12 @@
     }
   ],
   "latest_quarter": {
-    "period": "2026-1Q(누적)",
-    "revenue": 36691828118,
-    "op_income": 13078720345,
-    "op_margin": 0.3564,
-    "net_income": 11706760088,
-    "net_margin": 0.3191,
+    "period": "2026-3Q(누적)",
+    "revenue": 112638505767,
+    "op_income": 38240072341,
+    "op_margin": 0.3395,
+    "net_income": 30372717888,
+    "net_margin": 0.2696,
     "fs_div": "OFS"
   }
 }

@@ -2,7 +2,7 @@
   "code": "089980",
   "corp_code": "00181299",
   "source": "OpenDART",
-  "fetched_at": "2026-08-13T23:55:10",
+  "fetched_at": "2026-12-12T21:59:11",
   "unit": "원",
   "annual": [
     {
@@ -61,12 +61,12 @@
     }
   ],
   "latest_quarter": {
-    "period": "2026-반기(누적)",
-    "revenue": 104326404322,
-    "op_income": 4744990068,
-    "op_margin": 0.0455,
-    "net_income": 5686022219,
-    "net_margin": 0.0545,
+    "period": "2026-3Q(누적)",
+    "revenue": 165905154049,
+    "op_income": 7760472147,
+    "op_margin": 0.0468,
+    "net_income": 3642343534,
+    "net_margin": 0.022,
     "fs_div": "CFS"
   }
 }

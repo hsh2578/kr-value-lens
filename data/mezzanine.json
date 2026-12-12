@@ -3,19 +3,19 @@
   "overhang_pct": 0,
   "unknown_pct": 0,
   "items": [],
-  "as_of": "2026-11-24"
+  "as_of": "2026-12-12"
  },
  "213420": {
   "overhang_pct": 0,
   "unknown_pct": 0,
   "items": [],
-  "as_of": "2026-11-24"
+  "as_of": "2026-12-12"
  },
  "075580": {
   "overhang_pct": 0,
   "unknown_pct": 0,
   "items": [],
-  "as_of": "2026-11-24"
+  "as_of": "2026-12-12"
  },
  "237690": {
   "overhang_pct": 6.26,
@@ -32,13 +32,13 @@
     "near_money": true
    }
   ],
-  "as_of": "2026-11-24"
+  "as_of": "2026-12-12"
  },
  "178920": {
   "overhang_pct": 0,
   "unknown_pct": 0,
   "items": [],
-  "as_of": "2026-11-24"
+  "as_of": "2026-12-12"
  },
  "068760": {
   "overhang_pct": 0,
@@ -50,7 +50,7 @@
   "overhang_pct": 0,
   "unknown_pct": 0,
   "items": [],
-  "as_of": "2026-11-24"
+  "as_of": "2026-12-12"
  },
  "017960": {
   "overhang_pct": 2.6,
@@ -77,13 +77,13 @@
     "near_money": false
    }
   ],
-  "as_of": "2026-11-24"
+  "as_of": "2026-12-12"
  },
  "100090": {
   "overhang_pct": 0,
   "unknown_pct": 0,
   "items": [],
-  "as_of": "2026-11-24"
+  "as_of": "2026-12-12"
  },
  "080580": {
   "overhang_pct": 18.5,
@@ -120,7 +120,7 @@
     "near_money": true
    }
   ],
-  "as_of": "2026-11-24"
+  "as_of": "2026-12-12"
  },
  "121600": {
   "overhang_pct": 0,
@@ -157,7 +157,7 @@
     "near_money": false
    }
   ],
-  "as_of": "2026-11-24"
+  "as_of": "2026-12-12"
  },
  "018290": {
   "overhang_pct": 0,
@@ -174,13 +174,13 @@
     "near_money": true
    }
   ],
-  "as_of": "2026-11-24"
+  "as_of": "2026-12-12"
  },
  "377300": {
   "overhang_pct": 0,
   "unknown_pct": 0,
   "items": [],
-  "as_of": "2026-11-24"
+  "as_of": "2026-12-12"
  },
  "036620": {
   "overhang_pct": 0,
@@ -197,25 +197,25 @@
     "near_money": true
    }
   ],
-  "as_of": "2026-11-24"
+  "as_of": "2026-12-12"
  },
  "064350": {
   "overhang_pct": 0,
   "unknown_pct": 0,
   "items": [],
-  "as_of": "2026-11-24"
+  "as_of": "2026-12-12"
  },
  "086900": {
   "overhang_pct": 0,
   "unknown_pct": 0,
   "items": [],
-  "as_of": "2026-11-24"
+  "as_of": "2026-12-12"
  },
  "376300": {
   "overhang_pct": 0,
   "unknown_pct": 0,
   "items": [],
-  "as_of": "2026-11-24"
+  "as_of": "2026-12-12"
  },
  "035720": {
   "overhang_pct": 0.3,
@@ -242,19 +242,19 @@
     "near_money": false
    }
   ],
-  "as_of": "2026-11-24"
+  "as_of": "2026-12-12"
  },
  "120110": {
   "overhang_pct": 0,
   "unknown_pct": 0,
   "items": [],
-  "as_of": "2026-11-24"
+  "as_of": "2026-12-12"
  },
  "298050": {
   "overhang_pct": 0,
   "unknown_pct": 0,
   "items": [],
-  "as_of": "2026-11-24"
+  "as_of": "2026-12-12"
  },
  "267250": {
   "overhang_pct": 0,
@@ -266,7 +266,7 @@
   "overhang_pct": 0,
   "unknown_pct": 0,
   "items": [],
-  "as_of": "2026-11-24"
+  "as_of": "2026-12-12"
  },
  "071970": {
   "overhang_pct": 0,
@@ -284,7 +284,7 @@
   "overhang_pct": 0,
   "unknown_pct": 0,
   "items": [],
-  "as_of": "2026-11-24"
+  "as_of": "2026-12-12"
  },
  "025540": {
   "overhang_pct": 0,
@@ -313,18 +313,96 @@
   "overhang_pct": 0,
   "unknown_pct": 0,
   "items": [],
-  "as_of": "2026-11-24"
+  "as_of": "2026-12-12"
  },
  "100120": {
   "overhang_pct": 0,
   "unknown_pct": 0,
   "items": [],
-  "as_of": "2026-11-24"
+  "as_of": "2026-12-12"
  },
  "000100": {
   "overhang_pct": 0,
   "unknown_pct": 0,
   "items": [],
-  "as_of": "2026-11-24"
+  "as_of": "2026-12-12"
+ },
+ "005690": {
+  "overhang_pct": 0,
+  "unknown_pct": 0,
+  "items": [],
+  "as_of": "2026-12-12"
+ },
+ "237880": {
+  "overhang_pct": 0,
+  "unknown_pct": 0,
+  "items": [
+   {
+    "kind": "EB",
+    "rcept_no": "20260105000414",
+    "amount": 8422922380.0,
+    "price": 15406.0,
+    "pct_of_shares": 3.03,
+    "until": "2030-12-27",
+    "live": true,
+    "near_money": false
+   }
+  ],
+  "as_of": "2026-12-12"
+ },
+ "089980": {
+  "overhang_pct": 0,
+  "unknown_pct": 0,
+  "items": [
+   {
+    "kind": "CB",
+    "rcept_no": "20230508000614",
+    "amount": 60000000000.0,
+    "price": 31327.0,
+    "pct_of_shares": 10.7,
+    "until": "2028-04-10",
+    "live": true,
+    "near_money": false
+   },
+   {
+    "kind": "CB",
+    "rcept_no": "20260429000835",
+    "amount": 45000000000.0,
+    "price": 28876.0,
+    "pct_of_shares": 9.06,
+    "until": "2031-04-07",
+    "live": true,
+    "near_money": false
+   },
+   {
+    "kind": "EB",
+    "rcept_no": "20250923000297",
+    "amount": 8241254414.0,
+    "price": 20681.0,
+    "pct_of_shares": 2.49,
+    "until": "2030-09-01",
+    "live": true,
+    "near_money": false
+   }
+  ],
+  "as_of": "2026-12-12"
+ },
+ "034230": {
+  "overhang_pct": 0,
+  "unknown_pct": 0,
+  "items": [],
+  "as_of": "2026-12-12"
+ },
+ "253450": {
+  "overhang_pct": 0,
+  "unknown_pct": 0,
+  "items": [],
+  "as_of": "2026-12-12"
+ },
+ "294570": {
+  "overhang_pct": 0,
+  "unknown_pct": 0,
+  "items": [],
+  "as_of": "2026-12-12"
  }
 }
